@@ -1,0 +1,13 @@
+# UCAS Data Science | Team T07 | revised CDR–MMSE OLS analysis
+# Python 3.13.9 is recorded in the notebook metadata.
+# Original package versions were not recorded; dependencies are intentionally unpinned.
+numpy
+pandas
+scipy
+statsmodels
+matplotlib
+seaborn
+openpyxl
+ipython
+ipykernel
+notebook
